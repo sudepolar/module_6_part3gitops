@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: transactions
-          image: ghcr.io/sudepolar/module_6_part3backend-transactions:534e27e9540f622947625dfd3a1839676009c79f
+          image: ghcr.io/sudepolar/module_6_part3backend-transactions:746152b7310e1ca9ad548f79c2334597094f6666
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
